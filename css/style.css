@@ -69,3 +69,84 @@ img[src="images/1 блок.svg"] {
 area {
   cursor: pointer;
 }
+
+/* ── Скачивание схем (PDF) ─────────────────────────────────────────────── */
+.downloads {
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+}
+
+.downloads-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.download-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.download-card::before {
+  content: "⬇";
+  color: var(--color-primary);
+}
+
+.download-card:hover,
+.download-btn:hover {
+  border-color: var(--color-primary-light);
+}
+
+.download-btn {
+  text-decoration: none;
+}
+
+.scheme-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+/* Схемы блоков повёрнуты на 90° и выступают на 100px над своим местом */
+.scheme-head--rotated {
+  margin: 60px 0;
+}
+
+.scheme-head h2,
+.scheme-head h3 {
+  margin: 0;
+}
+
+/* ── Схемы гипермаркета ────────────────────────────────────────────────── */
+.blocks h3 {
+  margin: 0;
+  color: var(--color-primary);
+}
+
+.hyper-img {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+/* Отступ от повёрнутой схемы 1 блока */
+#titleHyper {
+  margin-top: 80px;
+}

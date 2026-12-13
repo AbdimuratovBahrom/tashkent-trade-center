@@ -39,6 +39,10 @@ function applyTranslations() {
   if (title3) title3.textContent = t.title3;
   if (title2) title2.textContent = t.title2;
   if (title1) title1.textContent = t.title1;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const text = t[el.dataset.i18n];
+    if (text) el.textContent = text;
+  });
 }
 
 function setLang(lang) {

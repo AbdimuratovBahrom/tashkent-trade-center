@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#1e40af"/>
   <title>Схема магазинов Ташкент Трейд Центр</title>
   <link rel="shortcut icon" href="/images/Logo Abu saxiy.jpg" type="image/x-icon">
-  <link rel="stylesheet" href="css/design-system.css">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/design-system.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=2">
 
 </head>
 
@@ -28,7 +28,22 @@
 
   <div class="blocks">
 
-    <h2 id="title3">Схема магазинов 3 блока</h2>
+    <section class="downloads" aria-labelledby="downloadsTitle">
+      <h2 id="downloadsTitle" data-i18n="downloadsTitle">Скачать схемы (PDF)</h2>
+      <div class="downloads-grid">
+        <a class="download-card" href="pdf/blok-1.pdf" download data-i18n="dlBlock1">1 блок</a>
+        <a class="download-card" href="pdf/blok-2.pdf" download data-i18n="dlBlock2">2 блок</a>
+        <a class="download-card" href="pdf/blok-3.pdf" download data-i18n="dlBlock3">3 блок</a>
+        <a class="download-card" href="pdf/gipermarket-podval.pdf" download data-i18n="dlPodval">Гипермаркет — подвал</a>
+        <a class="download-card" href="pdf/gipermarket-1-etazh.pdf" download data-i18n="dlEtazh1">Гипермаркет — 1 этаж</a>
+        <a class="download-card" href="pdf/gipermarket-2-etazh.pdf" download data-i18n="dlEtazh2">Гипермаркет — 2 этаж</a>
+      </div>
+    </section>
+
+    <div class="scheme-head scheme-head--rotated">
+      <h2 id="title3">Схема магазинов 3 блока</h2>
+      <a class="ds-btn download-btn" href="pdf/blok-3.pdf" download data-i18n="downloadPdf">⬇ Скачать PDF</a>
+    </div>
     <img src="images/3 блок.svg" usemap="#image-map" alt="Схема магазинов 3 блок"
       title="Схема магазинов 3 блок">
 
@@ -131,20 +146,46 @@
 
     <!-- 🔹 Контейнер для всплывающих подсказок -->
     <div class="tooltip" id="tooltip"></div>
-    <h2 id="title2">Схема магазинов 2 блока</h2>
+    <div class="scheme-head scheme-head--rotated">
+      <h2 id="title2">Схема магазинов 2 блока</h2>
+      <a class="ds-btn download-btn" href="pdf/blok-2.pdf" download data-i18n="downloadPdf">⬇ Скачать PDF</a>
+    </div>
 
     <img src="images/2 блок.svg" alt="Схема магазинов 2 блок" title="Схема магазинов 2 блок">
 
-    <h2 id="title1">Схема магазинов 1 блока</h2>
+    <div class="scheme-head scheme-head--rotated">
+      <h2 id="title1">Схема магазинов 1 блока</h2>
+      <a class="ds-btn download-btn" href="pdf/blok-1.pdf" download data-i18n="downloadPdf">⬇ Скачать PDF</a>
+    </div>
 
-    <img src="images/1 блок.svg" alt="Схема магазинов 3 блок" title="Схема магазинов 1 блок">
+    <img src="images/1 блок.svg" alt="Схема магазинов 1 блок" title="Схема магазинов 1 блок">
+
+    <h2 id="titleHyper" class="section-title" data-i18n="titleHyper">Схема магазинов гипермаркета</h2>
+
+    <div class="scheme-head">
+      <h3 data-i18n="titlePodval">Гипермаркет — подвал</h3>
+      <a class="ds-btn download-btn" href="pdf/gipermarket-podval.pdf" download data-i18n="downloadPdf">⬇ Скачать PDF</a>
+    </div>
+    <img class="hyper-img" src="images/gipermarket-podval.jpg" alt="Гипермаркет — подвал" loading="lazy">
+
+    <div class="scheme-head">
+      <h3 data-i18n="titleEtazh1">Гипермаркет — 1 этаж</h3>
+      <a class="ds-btn download-btn" href="pdf/gipermarket-1-etazh.pdf" download data-i18n="downloadPdf">⬇ Скачать PDF</a>
+    </div>
+    <img class="hyper-img" src="images/gipermarket-1-etazh.svg" alt="Гипермаркет — 1 этаж" loading="lazy">
+
+    <div class="scheme-head">
+      <h3 data-i18n="titleEtazh2">Гипермаркет — 2 этаж</h3>
+      <a class="ds-btn download-btn" href="pdf/gipermarket-2-etazh.pdf" download data-i18n="downloadPdf">⬇ Скачать PDF</a>
+    </div>
+    <img class="hyper-img" src="images/gipermarket-2-etazh.svg" alt="Гипермаркет — 2 этаж" loading="lazy">
 
     
 
   </div>
 
-  <script src="js/translations.js"></script>
-  <script src="js/script.js"></script>
+  <script src="js/translations.js?v=2"></script>
+  <script src="js/script.js?v=2"></script>
 </body>
 
 </html>
