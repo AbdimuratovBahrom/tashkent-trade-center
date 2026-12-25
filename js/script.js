@@ -43,6 +43,14 @@ function applyTranslations() {
     const text = t[el.dataset.i18n];
     if (text) el.textContent = text;
   });
+  // Схемы 2 и 3 блока: русская или узбекская версия
+  const v = currentLang === 'ru' ? 'ru' : 'uz';
+  document.querySelectorAll('[data-src-' + v + ']').forEach(el => {
+    el.setAttribute('src', el.getAttribute('data-src-' + v));
+  });
+  document.querySelectorAll('[data-href-' + v + ']').forEach(el => {
+    el.setAttribute('href', el.getAttribute('data-href-' + v));
+  });
 }
 
 function setLang(lang) {

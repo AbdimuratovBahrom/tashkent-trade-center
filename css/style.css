@@ -8,27 +8,6 @@ body {
 
 
 
-img[src="images/3 блок.svg"] {
-     
-      margin-top: 30px;
-      width: 800px;
-      transform: rotate(90deg);
-      height: 600px;
-      image-rendering: pixelated;
-      
-    
-}
-
-img[src="images/2 блок.svg"] {
-
-  margin-top: 10px;
-  width: 800px;
-  transform: rotate(90deg);
-  height: 600px;
-  image-rendering: pixelated;
-  margin-bottom: 40px;
-
-}
 img[src="images/1 блок.svg"] {
 
   margin-top: 10px;
@@ -149,4 +128,23 @@ area {
 /* Отступ от повёрнутой схемы 1 блока */
 #titleHyper {
   margin-top: 80px;
+}
+
+/* ── Новые схемы 2 и 3 блока (горизонтальные, без поворота) ─────────────── */
+.scheme-head--plain {
+  margin: 40px 0 12px;
+}
+
+.block-link {
+  display: block;
+  text-align: center;
+}
+
+.block-img {
+  width: 100%;
+  max-width: 1400px;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
 }
