@@ -13,6 +13,7 @@ const translations = {
     dlBlock1: "1 блок",
     dlBlock2: "2 блок",
     dlBlock3: "3 блок",
+    dlBlock3Poster: "3 блок — плакат (4 листа A4)",
     dlPodval: "Гипермаркет — подвал",
     dlEtazh1: "Гипермаркет — 1 этаж",
     dlEtazh2: "Гипермаркет — 2 этаж"
@@ -30,6 +31,7 @@ const translations = {
     dlBlock1: "1-blok",
     dlBlock2: "2-blok",
     dlBlock3: "3-blok",
+    dlBlock3Poster: "3-blok — plakat (4 ta A4 varaq, ruscha)",
     dlPodval: "Gipermarket — yerto'la",
     dlEtazh1: "Gipermarket — 1-qavat",
     dlEtazh2: "Gipermarket — 2-qavat",
@@ -58,6 +60,7 @@ const translations = {
     dlBlock1: "1-блок",
     dlBlock2: "2-блок",
     dlBlock3: "3-блок",
+    dlBlock3Poster: "3-блок — плакат (4 та A4 варақ, русча)",
     dlPodval: "Гипермаркет — ертўла",
     dlEtazh1: "Гипермаркет — 1-қават",
     dlEtazh2: "Гипермаркет — 2-қават",
